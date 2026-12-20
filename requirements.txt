@@ -1,0 +1,5 @@
+Django>=5.2,<6.0
+djangorestframework>=3.16
+drf-spectacular>=0.28
+django-environ>=0.12
+requests>=2.32
